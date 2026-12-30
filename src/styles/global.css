@@ -42,6 +42,8 @@
 
 * { box-sizing: border-box; }
 html { background: var(--bg); scroll-behavior: smooth; }
+/* Web fonts can load after the jump to an anchor and shorten the text above it; this keeps the heading in view. */
+:is(h2, h3)[id] { scroll-margin-top: 5rem; }
 body { margin: 0; color: var(--text); background: var(--bg); font-family: var(--font-body); }
 a { color: inherit; text-underline-offset: 0.2em; }
 img { display: block; max-width: 100%; height: auto; }
