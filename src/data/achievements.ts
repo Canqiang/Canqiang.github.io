@@ -117,6 +117,14 @@ export const competitions: AchievementGroup = {
       href: 'https://www.kaggle.com/competitions/orbit-wars/leaderboard',
     },
     {
+      title: { en: 'Enveda CASMI 2026 — Molecule ID From Mass Spectra', zh: 'Enveda CASMI 2026 — 质谱分子鉴定' },
+      detail: {
+        en: 'Kaggle · Silver medal · Rank 209 of 7,275',
+        zh: 'Kaggle · 银牌 · 7,275 支队伍中排名第 209',
+      },
+      href: 'https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard',
+    },
+    {
       title: {
         en: 'AI Mathematical Olympiad — Progress Prize 3',
         zh: 'AI 数学奥林匹克 — Progress Prize 3',

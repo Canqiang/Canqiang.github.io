@@ -2,8 +2,8 @@
 translationKey: competitions
 locale: en
 title: Kaggle & Selected Competitions
-summary: Kaggle Notebooks Master with 6 gold and 4 silver notebook medals, 7 competition medals, and a PrecisionFDA placement.
-period: As of 2026-10-29
+summary: Kaggle Notebooks Master with 6 gold and 4 silver notebook medals, 8 competition medals, and a PrecisionFDA placement.
+period: As of 2026-12-30
 role: Notebook author and competition participant
 category: competitions
 technologies: [Program Synthesis, Reinforcement Learning, LLM Reasoning, Medical Imaging]
@@ -19,7 +19,7 @@ order: 5
 draft: false
 ---
 
-Competitions and public notebooks are one source of evidence in my record, alongside open-source engineering, product delivery, publications, and patents. As of October 29, 2026, I hold **Kaggle Notebooks Master** standing, with **6 gold and 4 silver notebook medals**. My separate competition standing is **Competitions Expert**, with **2 silver and 5 bronze competition medals** across program synthesis, strategy agents, agent security, LLM reasoning, and biomedical modeling.
+Competitions and public notebooks are one source of evidence in my record, alongside open-source engineering, product delivery, publications, and patents. As of December 30, 2026, I hold **Kaggle Notebooks Master** standing, with **6 gold and 4 silver notebook medals**. My separate competition standing is **Competitions Expert**, with **3 silver and 5 bronze competition medals** across program synthesis, strategy agents, agent security, LLM reasoning, and biomedical modeling.
 
 ## Selected results
 
@@ -38,6 +38,12 @@ Kaggle · Featured · Simulation · Silver medal · 112th of 4,729 teams
 Using an existing BC→PPO self-play stack, I ran policy, reward, and training-configuration experiments and integrated a two-player/four-player policy router with PyTorch-free NumPy deployment. My recorded modifications include comeback-reward experiments, run configuration, JAX compilation flags, and a persistent compilation cache. The [patch record](https://github.com/Canqiang/orbit-wars/blob/main/helios/PATCHES.md) identifies the imported stack and the changes made on top of it.
 
 Evaluation used the official environment and paired seeds to test whether candidate policies transferred to external opponents. The retrospective retains negative results from reward shaping, additional self-play, and supervision experiments rather than treating them as stable gains. [Approach and experimental retrospective](https://github.com/Canqiang/orbit-wars/blob/main/public_release/docs/orbit-wars-approach-writeup.md)
+
+### Enveda CASMI 2026 — Molecule ID From Mass Spectra
+
+Kaggle · Featured · Code · Silver medal · 209th of 7,275 teams
+
+A competition on predicting the 2D structures of small molecules in biological extracts from their mass spectra. [Competition page](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra)
 
 ### AI Mathematical Olympiad — Progress Prize 3
 

@@ -1,7 +1,7 @@
 import type { Locale } from '../i18n/config';
 import type { Localized } from './site';
 
-export const resumeUpdatedOn = '2026-11-27';
+export const resumeUpdatedOn = '2026-12-30';
 
 export type ResumeVariant = 'systems' | 'algorithms';
 type LocalizedList = Record<Locale, string[]>;

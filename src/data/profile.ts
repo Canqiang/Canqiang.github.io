@@ -49,12 +49,12 @@ const count = (value: number) => value.toLocaleString('en-US');
 
 export const publicAchievements = (bilibili: BilibiliFigures): PublicAchievement[] => [
   {
-    checkedOn: '2026-10-29',
+    checkedOn: '2026-12-30',
     title: { en: 'Kaggle Notebooks Master', zh: 'Kaggle Notebooks Master（代码赛道）' },
     metric: { en: '6 gold · 4 silver notebook medals', zh: '代码奖牌 6 金 · 4 银' },
     detail: {
-      en: 'Competitions Expert with 2 silver and 5 bronze medals, including NeuroGolf silver (63/2,963), Orbit Wars silver (112/4,729), AIMO3 and AI Agent Security bronze.',
-      zh: '竞赛等级为 Competitions Expert，另获 2 银 5 铜，含 NeuroGolf 银牌（63/2,963）、Orbit Wars 银牌（112/4,729）、AIMO3 与 AI Agent Security 铜牌。',
+      en: 'Competitions Expert with 3 silver and 5 bronze medals, including NeuroGolf silver (63/2,963), Orbit Wars silver (112/4,729), Enveda CASMI silver (209/7,275), AIMO3 and AI Agent Security bronze.',
+      zh: '竞赛等级为 Competitions Expert，另获 3 银 5 铜，含 NeuroGolf 银牌（63/2,963）、Orbit Wars 银牌（112/4,729）、Enveda CASMI 银牌（209/7,275）、AIMO3 与 AI Agent Security 铜牌。',
     },
     href: 'https://www.kaggle.com/canqiang',
   },

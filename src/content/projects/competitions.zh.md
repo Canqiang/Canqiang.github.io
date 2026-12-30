@@ -2,8 +2,8 @@
 translationKey: competitions
 locale: zh
 title: Kaggle 与精选竞赛
-summary: Kaggle Notebooks Master，获 6 金 4 银代码奖牌、7 枚竞赛奖牌及一项 PrecisionFDA 名次。
-period: 截至 2026-10-29
+summary: Kaggle Notebooks Master，获 6 金 4 银代码奖牌、8 枚竞赛奖牌及一项 PrecisionFDA 名次。
+period: 截至 2026-12-30
 role: Notebook 作者、竞赛参与者
 category: competitions
 technologies: [程序合成, 强化学习, 大模型推理, 医学影像]
@@ -19,7 +19,7 @@ order: 5
 draft: false
 ---
 
-竞赛与公开 Notebook 是我的经历证据来源之一，与开源工程、产品交付、论文和专利并列。截至 2026 年 10 月 29 日，我已获得 **Kaggle Notebooks Master（代码赛道大师）**称号，拥有 **6 金 4 银代码奖牌**。竞赛赛道等级为 **Competitions Expert**，累计 **2 银 5 铜竞赛奖牌**，覆盖程序合成、策略智能体、智能体安全、大模型推理与生物医学建模。
+竞赛与公开 Notebook 是我的经历证据来源之一，与开源工程、产品交付、论文和专利并列。截至 2026 年 12 月 30 日，我已获得 **Kaggle Notebooks Master（代码赛道大师）**称号，拥有 **6 金 4 银代码奖牌**。竞赛赛道等级为 **Competitions Expert**，累计 **3 银 5 铜竞赛奖牌**，覆盖程序合成、策略智能体、智能体安全、大模型推理与生物医学建模。
 
 ## 精选成绩
 
@@ -38,6 +38,12 @@ Kaggle · Featured · 仿真竞赛 · 银牌 · 4,729 支队伍中排名第 112
 我基于已有的 BC→PPO 自博弈训练栈开展策略、奖励与训练配置实验，并整合按二人／四人对局选择策略的路由及不依赖 PyTorch 的 NumPy 部署。个人修改记录包括落后状态下的奖励塑形实验、运行配置，以及 JAX 编译参数和持久编译缓存；训练栈的来源与修改边界见 [PATCHES](https://github.com/Canqiang/orbit-wars/blob/main/helios/PATCHES.md)。
 
 评测使用官方环境与配对种子，检查候选策略是否能迁移到外部对手。复盘保留了奖励塑形、扩大自博弈和监督实验的负结果，未将它们写成稳定增益。[方案与实验复盘](https://github.com/Canqiang/orbit-wars/blob/main/public_release/docs/orbit-wars-approach-writeup.md)
+
+### Enveda CASMI 2026 — Molecule ID From Mass Spectra
+
+Kaggle · Featured · Code · 银牌 · 7,275 支队伍中排名第 209
+
+一项根据质谱数据预测生物提取物中小分子二维结构的竞赛。[竞赛页面](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra)
 
 ### AI 数学奥林匹克 — Progress Prize 3
 
