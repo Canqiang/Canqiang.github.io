@@ -50,6 +50,10 @@ The local link command requires Lychee v0.24.2. Its remap checks absolute canoni
 - Describe Core-AI as a team-built open-source framework and Xander as a contributor; do not imply sole authorship.
 - Treat Kaggle as one peer achievement among projects, research, open source, and other competitions.
 
+## Public figures
+
+Every build asks Bilibili for the channel's followers and the Transformer explainer's views and saves, and dates them that day (Shanghai time). If Bilibili gives no usable answer within five seconds, the pages keep the figures and date typed as `bilibiliSnapshot` in `src/data/profile.ts`, and the build log says why. Kaggle medals and ranks are typed by hand. The PDFs in `public/resumes/` keep the figures from the day they were exported.
+
 ## Release gates and deployment
 
 Pushes to `main` trigger `.github/workflows/deploy.yml`. The workflow installs from the lockfile, runs tests and Astro/translation checks, regenerates social images, builds the static site, checks generated links with Lychee, and runs Lighthouse CI. GitHub Pages deployment starts only after every gate succeeds. The workflow can also be started manually with `workflow_dispatch`.

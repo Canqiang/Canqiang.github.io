@@ -6,6 +6,7 @@ import { resumeUpdatedOn, resumeVariants, type ResumeVariant } from '../../data/
 import { identity, publicLinks } from '../../data/site';
 import type { Locale } from '../../i18n/config';
 import { localizedPath } from '../../i18n/routes';
+import { currentBilibiliFigures } from '../../lib/bilibili';
 
 interface Props { locale: Locale; variant?: ResumeVariant }
 const { locale, variant = 'systems' } = Astro.props;
@@ -31,7 +32,7 @@ const recent = { kind: 'experience', id: 'resume-experience-title', title: copy.
 const projects = { kind: 'projects', id: 'resume-projects-title', title: copy.projects, indices: [] };
 const earlier = { kind: 'experience', id: 'resume-earlier-title', title: copy.earlier, indices: [3, 2, 1, 0] };
 const sections = variant === 'systems' ? [recent, projects, earlier] : [projects, recent, earlier];
-const [kaggle, bilibili] = publicAchievements;
+const [kaggle, bilibili] = publicAchievements(await currentBilibiliFigures());
 ---
 
 <div class="resume-page shell">

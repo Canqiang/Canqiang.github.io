@@ -1,14 +1,16 @@
 ---
 import { publicAchievements } from '../data/profile';
 import type { Locale } from '../i18n/config';
+import { currentBilibiliFigures } from '../lib/bilibili';
 
 interface Props { locale: Locale; }
 const { locale } = Astro.props;
+const achievements = publicAchievements(await currentBilibiliFigures());
 ---
 
 <div class="public-achievements">
   <ul class="public-achievements__list">
-    {publicAchievements.map((item) => (
+    {achievements.map((item) => (
       <li>
         <h3><a href={item.href}>{item.title[locale]}</a></h3>
         <p class="public-achievements__metric">{item.metric[locale]}</p>
