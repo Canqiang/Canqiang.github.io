@@ -114,9 +114,10 @@ jobs:
             fi
           done
 
+          # Another site being down does not make our links wrong, and stopping here
+          # would also stop the daily refresh of the public figures.
           rm -f .lycheecache
-          echo "Transient 503/504 errors persisted after 3 retries."
-          exit 1
+          echo "::warning title=Link check::Some sites still answered 503 or 504 after 3 retries, so their links were not verified. Deploying anyway."
 
       - name: Run Lighthouse CI
         run: npx --no-install lhci autorun

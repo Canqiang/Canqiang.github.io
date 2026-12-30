@@ -56,7 +56,7 @@ Every build asks Bilibili for the channel's followers and the Transformer explai
 
 ## Release gates and deployment
 
-Pushes to `main` trigger `.github/workflows/deploy.yml`. The workflow installs from the lockfile, runs tests and Astro/translation checks, regenerates social images, builds the static site, checks generated links with Lychee, and runs Lighthouse CI. GitHub Pages deployment starts only after every gate succeeds. The workflow can also be started manually with `workflow_dispatch`.
+Pushes to `main` trigger `.github/workflows/deploy.yml`. The workflow installs from the lockfile, runs tests and Astro/translation checks, regenerates social images, builds the static site, checks generated links with Lychee, and runs Lighthouse CI. GitHub Pages deployment starts only after every gate succeeds. One exception: links whose sites still answer 503 or 504 after three retries are reported as a warning, so an outage elsewhere does not hold back the deployment. The workflow can also be started manually with `workflow_dispatch`.
 
 Before the first push to a new repository, enable the GitHub Pages Actions source once:
 
